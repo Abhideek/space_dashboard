@@ -1,0 +1,834 @@
+2026-05-21 18:24:37 [info]: Connected to MongoDB for seeding
+2026-05-21 18:24:37 [info]: Existing data cleared
+2026-05-21 18:24:37 [info]: ✅ Seeded: 6 satellites, 7 debris, 5 alerts
+2026-05-22 11:34:45 [info]: ✅ MongoDB connected: localhost
+2026-05-22 11:36:07 [info]: ✅ MongoDB connected: localhost
+2026-05-22 11:36:07 [info]: ✅ Socket.io initialised
+2026-05-22 11:36:07 [info]: 🚀 Server running on http://localhost:5001 [development]
+2026-05-22 11:36:37 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 11:37:07 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 11:37:37 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 11:38:07 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 11:45:09 [info]: Connected to MongoDB for seeding
+2026-05-22 11:45:09 [info]: Existing data cleared
+2026-05-22 11:45:09 [info]: ✅ Seeded: 6 satellites, 7 debris, 5 alerts
+2026-05-22 11:46:28 [info]: ✅ MongoDB connected: localhost
+2026-05-22 11:46:28 [info]: ✅ Socket.io initialised
+2026-05-22 11:46:28 [info]: 🚀 Server running on http://localhost:5001 [development]
+2026-05-22 11:46:43 [http]: ::1 - - [22/May/2026:06:16:43 +0000] "GET /api/satellites HTTP/1.1" 200 3068 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 11:46:58 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 11:47:00 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 11:47:00 [http]: ::1 - - [22/May/2026:06:17:00 +0000] "GET /api/collisions HTTP/1.1" 200 922 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 11:47:12 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 11:47:12 [http]: ::1 - - [22/May/2026:06:17:12 +0000] "GET /api/collisions HTTP/1.1" 200 922 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 11:47:14 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 11:47:14 [http]: ::1 - - [22/May/2026:06:17:14 +0000] "GET /api/collisions HTTP/1.1" 200 922 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 11:47:28 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 11:47:58 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 11:48:28 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 11:48:58 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 11:49:28 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 11:49:58 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 11:50:28 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 11:50:58 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 11:51:28 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 11:51:58 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 11:52:28 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 11:52:58 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 11:53:28 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 11:53:58 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 11:54:28 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 11:54:58 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:02:38 [info]: Connected to MongoDB for seeding
+2026-05-22 12:02:38 [info]: Existing data cleared
+2026-05-22 12:02:38 [info]: ✅ Seeded: 6 satellites, 7 debris, 5 alerts
+2026-05-22 12:02:42 [info]: ✅ MongoDB connected: localhost
+2026-05-22 12:02:42 [info]: ✅ Socket.io initialised
+2026-05-22 12:02:42 [info]: 🚀 Server running on http://localhost:5001 [development]
+2026-05-22 12:02:43 [info]: Socket connected: jsiVLuVfkpwIZThLAAAB
+2026-05-22 12:02:43 [info]: jsiVLuVfkpwIZThLAAAB subscribed to sat:SAT-ALPHA-7
+2026-05-22 12:02:43 [info]: jsiVLuVfkpwIZThLAAAB subscribed to sat:SAT-ALPHA-7
+2026-05-22 12:02:52 [info]: Socket disconnected: jsiVLuVfkpwIZThLAAAB — transport close
+2026-05-22 12:02:52 [info]: Socket connected: XzGUyR7ZO8ZFyV1KAAAD
+2026-05-22 12:02:52 [info]: XzGUyR7ZO8ZFyV1KAAAD subscribed to sat:SAT-ALPHA-7
+2026-05-22 12:02:52 [http]: ::1 - - [22/May/2026:06:32:52 +0000] "GET /api/satellites HTTP/1.1" 200 3068 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:02:52 [http]: ::1 - - [22/May/2026:06:32:52 +0000] "GET /api/debris HTTP/1.1" 200 3062 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:02:52 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:02:52 [http]: ::1 - - [22/May/2026:06:32:52 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:02:52 [http]: ::1 - - [22/May/2026:06:32:52 +0000] "GET /api/alerts HTTP/1.1" 200 1732 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:02:52 [http]: ::1 - - [22/May/2026:06:32:52 +0000] "GET /api/satellites HTTP/1.1" 200 3068 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:02:52 [http]: ::1 - - [22/May/2026:06:32:52 +0000] "GET /api/debris HTTP/1.1" 200 3062 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:02:52 [http]: ::1 - - [22/May/2026:06:32:52 +0000] "GET /api/alerts HTTP/1.1" 200 1732 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:02:52 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:02:52 [http]: ::1 - - [22/May/2026:06:32:52 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:02:52 [info]: XzGUyR7ZO8ZFyV1KAAAD subscribed to sat:SAT-ALPHA-7
+2026-05-22 12:03:06 [info]: Socket disconnected: XzGUyR7ZO8ZFyV1KAAAD — transport close
+2026-05-22 12:03:06 [info]: Socket connected: _kFLbpelhdHUyl-CAAAF
+2026-05-22 12:03:06 [info]: _kFLbpelhdHUyl-CAAAF subscribed to sat:SAT-ALPHA-7
+2026-05-22 12:03:06 [http]: ::1 - - [22/May/2026:06:33:06 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:06 [http]: ::1 - - [22/May/2026:06:33:06 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:06 [http]: ::1 - - [22/May/2026:06:33:06 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:06 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:03:06 [http]: ::1 - - [22/May/2026:06:33:06 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:06 [http]: ::1 - - [22/May/2026:06:33:06 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:06 [http]: ::1 - - [22/May/2026:06:33:06 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:06 [http]: ::1 - - [22/May/2026:06:33:06 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:06 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:03:06 [http]: ::1 - - [22/May/2026:06:33:06 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:06 [info]: _kFLbpelhdHUyl-CAAAF subscribed to sat:SAT-ALPHA-7
+2026-05-22 12:03:09 [info]: Socket disconnected: _kFLbpelhdHUyl-CAAAF — transport close
+2026-05-22 12:03:09 [info]: Socket connected: Z4FDlsjjvvqSWlXoAAAH
+2026-05-22 12:03:09 [http]: ::1 - - [22/May/2026:06:33:09 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:09 [http]: ::1 - - [22/May/2026:06:33:09 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:09 [http]: ::1 - - [22/May/2026:06:33:09 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:09 [http]: ::1 - - [22/May/2026:06:33:09 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:09 [http]: ::1 - - [22/May/2026:06:33:09 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:09 [http]: ::1 - - [22/May/2026:06:33:09 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:09 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:03:09 [http]: ::1 - - [22/May/2026:06:33:09 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:09 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:03:09 [http]: ::1 - - [22/May/2026:06:33:09 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:09 [info]: Z4FDlsjjvvqSWlXoAAAH subscribed to sat:SAT-ALPHA-7
+2026-05-22 12:03:09 [info]: Z4FDlsjjvvqSWlXoAAAH subscribed to sat:SAT-ALPHA-7
+2026-05-22 12:03:12 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:03:13 [info]: Socket disconnected: Z4FDlsjjvvqSWlXoAAAH — transport close
+2026-05-22 12:03:13 [info]: Socket connected: EIZiN7Stwu2lMpsGAAAJ
+2026-05-22 12:03:13 [info]: EIZiN7Stwu2lMpsGAAAJ subscribed to sat:SAT-ALPHA-7
+2026-05-22 12:03:13 [http]: ::1 - - [22/May/2026:06:33:13 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:13 [http]: ::1 - - [22/May/2026:06:33:13 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:13 [http]: ::1 - - [22/May/2026:06:33:13 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:13 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:03:13 [http]: ::1 - - [22/May/2026:06:33:13 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:13 [http]: ::1 - - [22/May/2026:06:33:13 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:13 [http]: ::1 - - [22/May/2026:06:33:13 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:13 [http]: ::1 - - [22/May/2026:06:33:13 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:13 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:03:13 [http]: ::1 - - [22/May/2026:06:33:13 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:13 [info]: EIZiN7Stwu2lMpsGAAAJ subscribed to sat:SAT-ALPHA-7
+2026-05-22 12:03:17 [info]: Socket disconnected: EIZiN7Stwu2lMpsGAAAJ — transport close
+2026-05-22 12:03:17 [info]: Socket connected: a6_mmiBKkP6CcTAHAAAL
+2026-05-22 12:03:17 [info]: a6_mmiBKkP6CcTAHAAAL subscribed to sat:SAT-ALPHA-7
+2026-05-22 12:03:17 [http]: ::1 - - [22/May/2026:06:33:17 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:17 [http]: ::1 - - [22/May/2026:06:33:17 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:03:17 [http]: ::1 - - [22/May/2026:06:33:17 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:17 [http]: ::1 - - [22/May/2026:06:33:17 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:17 [http]: ::1 - - [22/May/2026:06:33:17 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:17 [http]: ::1 - - [22/May/2026:06:33:17 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:17 [http]: ::1 - - [22/May/2026:06:33:17 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:03:17 [http]: ::1 - - [22/May/2026:06:33:17 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:03:17 [info]: a6_mmiBKkP6CcTAHAAAL subscribed to sat:SAT-ALPHA-7
+2026-05-22 12:03:42 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:04:12 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:04:20 [info]: Socket disconnected: a6_mmiBKkP6CcTAHAAAL — transport close
+2026-05-22 12:04:23 [info]: Socket connected: el3SBwUxEIFopzWCAAAN
+2026-05-22 12:04:26 [info]: Socket connected: qcBPiqQa8_ea3T-4AAAP
+2026-05-22 12:04:32 [info]: Socket connected: 97RtiVXfP5iWn6CEAAAR
+2026-05-22 12:04:42 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:04:44 [info]: 97RtiVXfP5iWn6CEAAAR subscribed to sat:SAT-ALPHA-7
+2026-05-22 12:04:44 [http]: ::1 - - [22/May/2026:06:34:44 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:04:44 [http]: ::1 - - [22/May/2026:06:34:44 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:04:44 [http]: ::1 - - [22/May/2026:06:34:44 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:04:44 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:04:44 [http]: ::1 - - [22/May/2026:06:34:44 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:04:44 [http]: ::1 - - [22/May/2026:06:34:44 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:04:44 [http]: ::1 - - [22/May/2026:06:34:44 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:04:44 [http]: ::1 - - [22/May/2026:06:34:44 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:04:44 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:04:44 [http]: ::1 - - [22/May/2026:06:34:44 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:04:44 [info]: 97RtiVXfP5iWn6CEAAAR subscribed to sat:SAT-ALPHA-7
+2026-05-22 12:04:49 [info]: Socket disconnected: 97RtiVXfP5iWn6CEAAAR — transport close
+2026-05-22 12:04:49 [info]: Socket connected: NQZnWNcG2cMyQG9fAAAT
+2026-05-22 12:04:49 [info]: NQZnWNcG2cMyQG9fAAAT subscribed to sat:SAT-ALPHA-7
+2026-05-22 12:04:50 [http]: ::1 - - [22/May/2026:06:34:50 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:04:50 [http]: ::1 - - [22/May/2026:06:34:50 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:04:50 [http]: ::1 - - [22/May/2026:06:34:50 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:04:50 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:04:50 [http]: ::1 - - [22/May/2026:06:34:50 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:04:50 [http]: ::1 - - [22/May/2026:06:34:50 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:04:50 [http]: ::1 - - [22/May/2026:06:34:50 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:04:50 [http]: ::1 - - [22/May/2026:06:34:50 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:04:50 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:04:50 [http]: ::1 - - [22/May/2026:06:34:50 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:04:50 [info]: NQZnWNcG2cMyQG9fAAAT subscribed to sat:SAT-ALPHA-7
+2026-05-22 12:05:01 [info]: Socket disconnected: NQZnWNcG2cMyQG9fAAAT — transport close
+2026-05-22 12:05:01 [info]: Socket connected: 9uQUEb2IxcZa0GhWAAAV
+2026-05-22 12:05:01 [info]: 9uQUEb2IxcZa0GhWAAAV subscribed to sat:SAT-ALPHA-7
+2026-05-22 12:05:01 [http]: ::1 - - [22/May/2026:06:35:01 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:01 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:05:01 [http]: ::1 - - [22/May/2026:06:35:01 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:01 [http]: ::1 - - [22/May/2026:06:35:01 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:01 [http]: ::1 - - [22/May/2026:06:35:01 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:01 [http]: ::1 - - [22/May/2026:06:35:01 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:01 [http]: ::1 - - [22/May/2026:06:35:01 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:01 [http]: ::1 - - [22/May/2026:06:35:01 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:01 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:05:01 [http]: ::1 - - [22/May/2026:06:35:01 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:01 [info]: 9uQUEb2IxcZa0GhWAAAV subscribed to sat:SAT-ALPHA-7
+2026-05-22 12:05:03 [info]: Socket disconnected: 9uQUEb2IxcZa0GhWAAAV — transport close
+2026-05-22 12:05:03 [info]: Socket connected: DnK7FDxGbnRbr_F8AAAX
+2026-05-22 12:05:03 [info]: DnK7FDxGbnRbr_F8AAAX subscribed to sat:SAT-ALPHA-7
+2026-05-22 12:05:03 [http]: ::1 - - [22/May/2026:06:35:03 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:03 [http]: ::1 - - [22/May/2026:06:35:03 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:03 [http]: ::1 - - [22/May/2026:06:35:03 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:03 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:05:03 [http]: ::1 - - [22/May/2026:06:35:03 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:03 [http]: ::1 - - [22/May/2026:06:35:03 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:03 [http]: ::1 - - [22/May/2026:06:35:03 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:03 [http]: ::1 - - [22/May/2026:06:35:03 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:03 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:05:03 [http]: ::1 - - [22/May/2026:06:35:03 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:03 [info]: DnK7FDxGbnRbr_F8AAAX subscribed to sat:SAT-ALPHA-7
+2026-05-22 12:05:06 [info]: Socket disconnected: DnK7FDxGbnRbr_F8AAAX — transport close
+2026-05-22 12:05:06 [info]: Socket connected: lM5gMwPS7RDQe8A0AAAZ
+2026-05-22 12:05:06 [info]: lM5gMwPS7RDQe8A0AAAZ subscribed to sat:SAT-ALPHA-7
+2026-05-22 12:05:06 [http]: ::1 - - [22/May/2026:06:35:06 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:06 [http]: ::1 - - [22/May/2026:06:35:06 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:06 [http]: ::1 - - [22/May/2026:06:35:06 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:06 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:05:06 [http]: ::1 - - [22/May/2026:06:35:06 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:06 [http]: ::1 - - [22/May/2026:06:35:06 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:06 [http]: ::1 - - [22/May/2026:06:35:06 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:06 [http]: ::1 - - [22/May/2026:06:35:06 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:06 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-22 12:05:06 [http]: ::1 - - [22/May/2026:06:35:06 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-22 12:05:06 [info]: lM5gMwPS7RDQe8A0AAAZ subscribed to sat:SAT-ALPHA-7
+2026-05-22 12:05:12 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-25 14:14:46 [info]: ✅ MongoDB connected: localhost
+2026-05-25 14:14:46 [info]: ✅ Socket.io initialised
+2026-05-25 14:14:46 [info]: 🚀 Server running on http://localhost:5001 [development]
+2026-05-25 14:15:16 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-25 14:15:43 [info]: Socket connected: YbI8GyVH8ZGMN18FAAAB
+2026-05-25 14:15:46 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-25 14:15:50 [info]: Socket connected: rEPy5OrTegcfTuO5AAAD
+2026-05-25 14:15:50 [info]: rEPy5OrTegcfTuO5AAAD subscribed to sat:SAT-ALPHA-7
+2026-05-25 14:15:50 [http]: ::1 - - [25/May/2026:08:45:50 +0000] "GET /api/satellites HTTP/1.1" 200 3068 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:15:50 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-25 14:15:50 [http]: ::1 - - [25/May/2026:08:45:50 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:15:50 [http]: ::1 - - [25/May/2026:08:45:50 +0000] "GET /api/satellites HTTP/1.1" 200 3068 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:15:50 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-25 14:15:50 [http]: ::1 - - [25/May/2026:08:45:50 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:15:50 [info]: rEPy5OrTegcfTuO5AAAD subscribed to sat:SAT-ALPHA-7
+2026-05-25 14:15:50 [http]: ::1 - - [25/May/2026:08:45:50 +0000] "GET /api/alerts HTTP/1.1" 200 1732 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:15:50 [http]: ::1 - - [25/May/2026:08:45:50 +0000] "GET /api/alerts HTTP/1.1" 200 1732 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:15:50 [http]: ::1 - - [25/May/2026:08:45:50 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:15:50 [http]: ::1 - - [25/May/2026:08:45:50 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:16:16 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-25 14:16:23 [info]: Socket disconnected: rEPy5OrTegcfTuO5AAAD — transport close
+2026-05-25 14:16:23 [info]: Socket connected: x9Ap-Q09sjkWiDKcAAAF
+2026-05-25 14:16:23 [info]: x9Ap-Q09sjkWiDKcAAAF subscribed to sat:SAT-ALPHA-7
+2026-05-25 14:16:23 [http]: ::1 - - [25/May/2026:08:46:23 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:16:23 [http]: ::1 - - [25/May/2026:08:46:23 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:16:23 [http]: ::1 - - [25/May/2026:08:46:23 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:16:23 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-25 14:16:23 [http]: ::1 - - [25/May/2026:08:46:23 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:16:23 [http]: ::1 - - [25/May/2026:08:46:23 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:16:23 [http]: ::1 - - [25/May/2026:08:46:23 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:16:23 [http]: ::1 - - [25/May/2026:08:46:23 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:16:23 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-25 14:16:23 [http]: ::1 - - [25/May/2026:08:46:23 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:16:23 [info]: x9Ap-Q09sjkWiDKcAAAF subscribed to sat:SAT-ALPHA-7
+2026-05-25 14:16:27 [info]: Socket disconnected: x9Ap-Q09sjkWiDKcAAAF — transport close
+2026-05-25 14:16:27 [info]: Socket connected: NF1ftt-eV9TEYrbuAAAH
+2026-05-25 14:16:27 [info]: NF1ftt-eV9TEYrbuAAAH subscribed to sat:SAT-ALPHA-7
+2026-05-25 14:16:27 [http]: ::1 - - [25/May/2026:08:46:27 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:16:27 [http]: ::1 - - [25/May/2026:08:46:27 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:16:27 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-25 14:16:27 [http]: ::1 - - [25/May/2026:08:46:27 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:16:27 [http]: ::1 - - [25/May/2026:08:46:27 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:16:27 [http]: ::1 - - [25/May/2026:08:46:27 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:16:27 [http]: ::1 - - [25/May/2026:08:46:27 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:16:27 [http]: ::1 - - [25/May/2026:08:46:27 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:16:27 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-25 14:16:27 [http]: ::1 - - [25/May/2026:08:46:27 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:16:27 [info]: NF1ftt-eV9TEYrbuAAAH subscribed to sat:SAT-ALPHA-7
+2026-05-25 14:16:32 [info]: Alert acknowledged: ALERT-A003 by operator
+2026-05-25 14:16:32 [http]: ::1 - - [25/May/2026:08:46:32 +0000] "PATCH /api/alerts/ALERT-A003/acknowledge HTTP/1.1" 200 536 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:16:32 [info]: Alert acknowledged: ALERT-A004 by operator
+2026-05-25 14:16:32 [http]: ::1 - - [25/May/2026:08:46:32 +0000] "PATCH /api/alerts/ALERT-A004/acknowledge HTTP/1.1" 200 458 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:16:32 [info]: Alert acknowledged: ALERT-A001 by operator
+2026-05-25 14:16:32 [http]: ::1 - - [25/May/2026:08:46:32 +0000] "PATCH /api/alerts/ALERT-A001/acknowledge HTTP/1.1" 200 539 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:16:32 [info]: Alert acknowledged: ALERT-A002 by operator
+2026-05-25 14:16:32 [http]: ::1 - - [25/May/2026:08:46:32 +0000] "PATCH /api/alerts/ALERT-A002/acknowledge HTTP/1.1" 200 451 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:16:32 [info]: Alert acknowledged: ALERT-A005 by operator
+2026-05-25 14:16:32 [http]: ::1 - - [25/May/2026:08:46:32 +0000] "PATCH /api/alerts/ALERT-A005/acknowledge HTTP/1.1" 200 443 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-25 14:16:46 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-25 14:17:16 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-25 14:17:44 [info]: Socket disconnected: YbI8GyVH8ZGMN18FAAAB — transport close
+2026-05-25 14:17:46 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-25 14:18:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-28 16:36:26 [info]: ✅ MongoDB connected: localhost
+2026-05-28 16:36:26 [info]: ✅ ML Socket.io loops started
+2026-05-28 16:36:26 [info]: ✅ Socket.io initialised
+2026-05-28 16:36:26 [info]: 🚀 Server running on http://localhost:5001 [development]
+2026-05-28 16:36:32 [info]: Socket connected: tkSJL-1evY-L3cmnAAAB
+2026-05-28 16:36:41 [info]: Socket connected: JQPIim9PHJRVHFHjAAAD
+2026-05-28 16:36:41 [info]: JQPIim9PHJRVHFHjAAAD subscribed to sat:SAT-ALPHA-7
+2026-05-28 16:36:41 [info]: JQPIim9PHJRVHFHjAAAD subscribed to sat:SAT-ALPHA-7
+2026-05-28 16:36:41 [http]: ::1 - - [28/May/2026:11:06:41 +0000] "GET /api/satellites HTTP/1.1" 200 3068 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:36:41 [http]: ::1 - - [28/May/2026:11:06:41 +0000] "GET /api/satellites HTTP/1.1" 200 3068 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:36:41 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-28 16:36:41 [http]: ::1 - - [28/May/2026:11:06:41 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:36:41 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-28 16:36:41 [http]: ::1 - - [28/May/2026:11:06:41 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:36:41 [http]: ::1 - - [28/May/2026:11:06:41 +0000] "GET /api/debris HTTP/1.1" 200 3062 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:36:41 [http]: ::1 - - [28/May/2026:11:06:41 +0000] "GET /api/debris HTTP/1.1" 200 3062 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:36:41 [http]: ::1 - - [28/May/2026:11:06:41 +0000] "GET /api/alerts HTTP/1.1" 200 2087 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:36:41 [http]: ::1 - - [28/May/2026:11:06:41 +0000] "GET /api/alerts HTTP/1.1" 200 2087 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:36:56 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-28 16:36:56 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-28 16:37:06 [info]: Socket disconnected: JQPIim9PHJRVHFHjAAAD — transport close
+2026-05-28 16:37:06 [info]: Socket connected: 6_r_dYI6EFoHIQfxAAAF
+2026-05-28 16:37:06 [info]: 6_r_dYI6EFoHIQfxAAAF subscribed to sat:SAT-ALPHA-7
+2026-05-28 16:37:06 [http]: ::1 - - [28/May/2026:11:07:06 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:06 [http]: ::1 - - [28/May/2026:11:07:06 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:06 [http]: ::1 - - [28/May/2026:11:07:06 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:06 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-28 16:37:06 [http]: ::1 - - [28/May/2026:11:07:06 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:06 [http]: ::1 - - [28/May/2026:11:07:06 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:06 [http]: ::1 - - [28/May/2026:11:07:06 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:06 [http]: ::1 - - [28/May/2026:11:07:06 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:06 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-28 16:37:06 [http]: ::1 - - [28/May/2026:11:07:06 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:06 [info]: 6_r_dYI6EFoHIQfxAAAF subscribed to sat:SAT-ALPHA-7
+2026-05-28 16:37:11 [info]: Socket disconnected: 6_r_dYI6EFoHIQfxAAAF — transport close
+2026-05-28 16:37:11 [info]: Socket connected: vMUjVLUi_48sW6HLAAAH
+2026-05-28 16:37:11 [info]: vMUjVLUi_48sW6HLAAAH subscribed to sat:SAT-ALPHA-7
+2026-05-28 16:37:11 [http]: ::1 - - [28/May/2026:11:07:11 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:11 [http]: ::1 - - [28/May/2026:11:07:11 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:11 [http]: ::1 - - [28/May/2026:11:07:11 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:11 [http]: ::1 - - [28/May/2026:11:07:11 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:11 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-28 16:37:11 [http]: ::1 - - [28/May/2026:11:07:11 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:11 [http]: ::1 - - [28/May/2026:11:07:11 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:11 [http]: ::1 - - [28/May/2026:11:07:11 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:11 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-28 16:37:11 [http]: ::1 - - [28/May/2026:11:07:11 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:11 [info]: vMUjVLUi_48sW6HLAAAH subscribed to sat:SAT-ALPHA-7
+2026-05-28 16:37:16 [info]: Socket disconnected: vMUjVLUi_48sW6HLAAAH — transport close
+2026-05-28 16:37:16 [info]: Socket connected: Hl2Cm2G3pEmEmi8uAAAJ
+2026-05-28 16:37:16 [info]: Hl2Cm2G3pEmEmi8uAAAJ subscribed to sat:SAT-ALPHA-7
+2026-05-28 16:37:16 [http]: ::1 - - [28/May/2026:11:07:16 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:16 [http]: ::1 - - [28/May/2026:11:07:16 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:16 [http]: ::1 - - [28/May/2026:11:07:16 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:16 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-28 16:37:16 [http]: ::1 - - [28/May/2026:11:07:16 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:16 [http]: ::1 - - [28/May/2026:11:07:16 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:16 [http]: ::1 - - [28/May/2026:11:07:16 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:16 [http]: ::1 - - [28/May/2026:11:07:16 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:16 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-28 16:37:16 [http]: ::1 - - [28/May/2026:11:07:16 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-28 16:37:16 [info]: Hl2Cm2G3pEmEmi8uAAAJ subscribed to sat:SAT-ALPHA-7
+2026-05-28 16:37:24 [info]: Socket disconnected: Hl2Cm2G3pEmEmi8uAAAJ — transport close
+2026-05-28 16:37:26 [info]: Socket disconnected: tkSJL-1evY-L3cmnAAAB — transport close
+2026-05-29 13:05:17 [info]: ✅ MongoDB connected: localhost
+2026-05-29 13:05:17 [info]: ✅ ML Socket.io loops started
+2026-05-29 13:05:17 [info]: ✅ Socket.io initialised
+2026-05-29 13:05:17 [info]: 🚀 Server running on http://localhost:5001 [development]
+2026-05-29 13:05:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:05:47 [warn]: ML trajectory/predict attempt 1 failed, retrying...
+2026-05-29 13:05:47 [warn]: ML trajectory/predict failed after 2 attempt(s): fetch failed
+2026-05-29 13:06:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:06:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:06:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:06:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:06:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:07:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:07:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:07:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:07:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:07:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:08:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:08:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:08:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:08:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:08:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:09:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:09:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:09:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:09:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:09:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:10:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:10:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:10:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:10:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:10:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:11:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:11:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:11:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:11:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:11:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:11:58 [info]: Socket connected: kK6C9WARk-1gjEE-AAAB
+2026-05-29 13:11:58 [http]: ::1 - - [29/May/2026:07:41:58 +0000] "GET /api/satellites HTTP/1.1" 200 3068 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-29 13:11:58 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:11:58 [http]: ::1 - - [29/May/2026:07:41:58 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-29 13:11:58 [http]: ::1 - - [29/May/2026:07:41:58 +0000] "GET /api/alerts HTTP/1.1" 200 2087 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-29 13:11:58 [http]: ::1 - - [29/May/2026:07:41:58 +0000] "GET /api/debris HTTP/1.1" 200 3062 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-29 13:11:58 [http]: ::1 - - [29/May/2026:07:41:58 +0000] "GET /api/satellites HTTP/1.1" 200 3068 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-29 13:11:58 [http]: ::1 - - [29/May/2026:07:41:58 +0000] "GET /api/debris HTTP/1.1" 200 3062 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-29 13:11:58 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:11:58 [http]: ::1 - - [29/May/2026:07:41:58 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-29 13:11:58 [http]: ::1 - - [29/May/2026:07:41:58 +0000] "GET /api/alerts HTTP/1.1" 200 2087 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-29 13:11:58 [info]: kK6C9WARk-1gjEE-AAAB subscribed to sat:SAT-ALPHA-7
+2026-05-29 13:11:58 [info]: kK6C9WARk-1gjEE-AAAB subscribed to sat:SAT-ALPHA-7
+2026-05-29 13:12:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:12:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:12:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:12:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:12:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:13:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:13:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:13:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:13:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:13:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:14:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:14:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:14:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:14:38 [info]: Socket disconnected: kK6C9WARk-1gjEE-AAAB — ping timeout
+2026-05-29 13:14:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:14:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:14:53 [info]: Socket connected: c_KSnzeA5OQ7_hCOAAAD
+2026-05-29 13:14:53 [info]: c_KSnzeA5OQ7_hCOAAAD subscribed to sat:SAT-ALPHA-7
+2026-05-29 13:14:53 [info]: c_KSnzeA5OQ7_hCOAAAD subscribed to sat:SAT-ALPHA-7
+2026-05-29 13:15:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:15:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:15:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:15:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:15:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:16:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:16:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:16:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:16:18 [info]: Socket disconnected: c_KSnzeA5OQ7_hCOAAAD — ping timeout
+2026-05-29 13:16:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:16:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:17:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:17:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:17:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:17:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:17:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:18:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:18:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:18:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:18:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:18:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:19:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:19:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:19:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:19:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:19:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:20:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:20:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:20:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:20:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:20:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:21:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:21:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:21:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:21:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:21:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:22:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:22:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:22:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:22:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:22:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:23:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:23:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:23:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:23:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:23:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:24:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:24:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:24:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:24:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:24:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:25:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:25:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:25:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:25:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:25:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:26:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:26:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:26:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:26:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:26:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:27:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:27:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:27:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:27:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:27:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:28:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:28:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:28:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:28:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:28:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:29:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:29:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:29:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:29:47 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:29:47 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:30:17 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:30:17 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:30:17 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:36:49 [warn]: MongoDB disconnected
+2026-05-29 13:36:50 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:36:50 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:36:50 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:37:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:37:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:37:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:37:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:37:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:38:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:38:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:38:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:38:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:38:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:39:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:39:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:39:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:39:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:39:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:39:56 [info]: Socket connected: qEIJhIZQKEH4dyWTAAAF
+2026-05-29 13:39:56 [info]: qEIJhIZQKEH4dyWTAAAF subscribed to sat:SAT-ALPHA-7
+2026-05-29 13:39:56 [info]: qEIJhIZQKEH4dyWTAAAF subscribed to sat:SAT-ALPHA-7
+2026-05-29 13:40:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:40:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:40:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:40:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:40:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:40:55 [info]: qEIJhIZQKEH4dyWTAAAF subscribed to sat:SAT-ALPHA-7
+2026-05-29 13:40:56 [http]: ::1 - - [29/May/2026:08:10:56 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-29 13:40:56 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:40:56 [http]: ::1 - - [29/May/2026:08:10:56 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-29 13:40:56 [http]: ::1 - - [29/May/2026:08:10:56 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-29 13:40:56 [http]: ::1 - - [29/May/2026:08:10:56 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-29 13:40:56 [http]: ::1 - - [29/May/2026:08:10:56 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-29 13:40:56 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:40:56 [http]: ::1 - - [29/May/2026:08:10:56 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-29 13:40:56 [http]: ::1 - - [29/May/2026:08:10:56 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-29 13:40:56 [http]: ::1 - - [29/May/2026:08:10:56 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-29 13:40:56 [info]: qEIJhIZQKEH4dyWTAAAF subscribed to sat:SAT-ALPHA-7
+2026-05-29 13:41:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:41:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:41:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:41:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:41:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:42:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:42:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:42:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:42:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:42:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:43:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:43:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:43:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:43:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:43:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:44:16 [info]: Socket disconnected: qEIJhIZQKEH4dyWTAAAF — ping timeout
+2026-05-29 13:44:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:44:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:44:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:44:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:44:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:45:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:45:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:45:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:45:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:45:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:46:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:46:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:46:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:46:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:46:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:47:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:47:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:47:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:47:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:47:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:48:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:48:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:48:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:48:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:48:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:49:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:49:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:49:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:49:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:49:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:50:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:50:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:50:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:50:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:50:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:51:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:51:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:51:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:51:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:51:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:52:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:52:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:52:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:52:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:52:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:53:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:53:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:53:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:53:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:53:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:54:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:54:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:54:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:54:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:54:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:55:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:55:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:55:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:55:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:55:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:55:57 [info]: Socket connected: CEpyx5XH98U-3cd2AAAH
+2026-05-29 13:55:57 [info]: CEpyx5XH98U-3cd2AAAH subscribed to sat:SAT-ALPHA-7
+2026-05-29 13:55:57 [info]: CEpyx5XH98U-3cd2AAAH subscribed to sat:SAT-ALPHA-7
+2026-05-29 13:55:57 [info]: CEpyx5XH98U-3cd2AAAH subscribed to sat:SAT-ALPHA-7
+2026-05-29 13:55:57 [info]: CEpyx5XH98U-3cd2AAAH subscribed to sat:SAT-ALPHA-7
+2026-05-29 13:56:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:56:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:56:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:56:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:56:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:57:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:57:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:57:22 [info]: Socket disconnected: CEpyx5XH98U-3cd2AAAH — ping timeout
+2026-05-29 13:57:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:57:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:57:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:58:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:58:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:58:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:58:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:58:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 13:59:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:59:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:59:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 13:59:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 13:59:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 14:00:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:00:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:00:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:00:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:00:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 14:01:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:01:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:01:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:01:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:01:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 14:02:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:02:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:02:44 [info]: Socket connected: sn1I-_8YxM-MIEOlAAAJ
+2026-05-29 14:02:44 [info]: sn1I-_8YxM-MIEOlAAAJ subscribed to sat:SAT-ALPHA-7
+2026-05-29 14:02:44 [info]: sn1I-_8YxM-MIEOlAAAJ subscribed to sat:SAT-ALPHA-7
+2026-05-29 14:02:44 [info]: sn1I-_8YxM-MIEOlAAAJ subscribed to sat:SAT-ALPHA-7
+2026-05-29 14:02:44 [info]: sn1I-_8YxM-MIEOlAAAJ subscribed to sat:SAT-ALPHA-7
+2026-05-29 14:02:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:02:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:02:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 14:03:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:03:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:03:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:03:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:03:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 14:04:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:04:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:04:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:04:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:04:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 14:05:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:05:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:05:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:05:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:05:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 14:06:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:06:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:06:39 [info]: Socket disconnected: sn1I-_8YxM-MIEOlAAAJ — ping timeout
+2026-05-29 14:06:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:06:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:06:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 14:07:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:07:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:07:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:07:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:07:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 14:08:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:08:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:08:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:08:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:08:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 14:09:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:09:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:09:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:09:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:09:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 14:10:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:10:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:10:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:10:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:10:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 14:10:50 [info]: Socket connected: aL6sWMxK8hgSKwk9AAAL
+2026-05-29 14:10:50 [info]: aL6sWMxK8hgSKwk9AAAL subscribed to sat:SAT-ALPHA-7
+2026-05-29 14:10:50 [info]: aL6sWMxK8hgSKwk9AAAL subscribed to sat:SAT-ALPHA-7
+2026-05-29 14:10:50 [info]: aL6sWMxK8hgSKwk9AAAL subscribed to sat:SAT-ALPHA-7
+2026-05-29 14:10:50 [info]: aL6sWMxK8hgSKwk9AAAL subscribed to sat:SAT-ALPHA-7
+2026-05-29 14:11:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:11:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:11:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:11:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:11:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 14:12:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:12:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:12:40 [info]: Socket disconnected: aL6sWMxK8hgSKwk9AAAL — ping timeout
+2026-05-29 14:12:47 [info]: Socket connected: 78ucl2JgYBoSlFYKAAAN
+2026-05-29 14:12:47 [info]: 78ucl2JgYBoSlFYKAAAN subscribed to sat:SAT-ALPHA-7
+2026-05-29 14:12:47 [info]: 78ucl2JgYBoSlFYKAAAN subscribed to sat:SAT-ALPHA-7
+2026-05-29 14:12:47 [info]: 78ucl2JgYBoSlFYKAAAN subscribed to sat:SAT-ALPHA-7
+2026-05-29 14:12:47 [info]: 78ucl2JgYBoSlFYKAAAN subscribed to sat:SAT-ALPHA-7
+2026-05-29 14:12:49 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:12:49 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-29 14:12:49 [info]: ML collision broadcast: 0 conjunctions
+2026-05-29 14:12:52 [info]: Socket disconnected: 78ucl2JgYBoSlFYKAAAN — transport close
+2026-05-29 14:13:19 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-29 14:13:19 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-05-30 14:28:31 [info]: ✅ MongoDB connected: localhost
+2026-05-30 14:28:31 [info]: ✅ ML Socket.io loops started
+2026-05-30 14:28:31 [info]: ✅ Socket.io initialised
+2026-05-30 14:28:31 [info]: 🚀 Server running on http://localhost:5001 [development]
+2026-05-30 14:28:36 [info]: Socket connected: Ai5G4ynjwrq_IxoWAAAB
+2026-05-30 14:28:43 [info]: Socket connected: IdvgWoShL95ygUAlAAAD
+2026-05-30 14:28:43 [info]: IdvgWoShL95ygUAlAAAD subscribed to sat:SAT-ALPHA-7
+2026-05-30 14:28:43 [http]: ::1 - - [30/May/2026:08:58:43 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-30 14:28:43 [http]: ::1 - - [30/May/2026:08:58:43 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-30 14:28:43 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-30 14:28:43 [http]: ::1 - - [30/May/2026:08:58:43 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-30 14:28:43 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-30 14:28:43 [http]: ::1 - - [30/May/2026:08:58:43 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-30 14:28:43 [http]: ::1 - - [30/May/2026:08:58:43 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-30 14:28:43 [http]: ::1 - - [30/May/2026:08:58:43 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-30 14:28:43 [http]: ::1 - - [30/May/2026:08:58:43 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-30 14:28:43 [http]: ::1 - - [30/May/2026:08:58:43 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15"
+2026-05-30 14:28:43 [info]: IdvgWoShL95ygUAlAAAD subscribed to sat:SAT-ALPHA-7
+2026-05-30 14:29:01 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-30 14:29:01 [warn]: ML trajectory/predict attempt 1 failed, retrying...
+2026-05-30 14:29:01 [warn]: ML trajectory/predict failed after 2 attempt(s): fetch failed
+2026-05-30 14:29:31 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-30 14:29:31 [warn]: ML collision/analyse attempt 1 failed, retrying...
+2026-05-30 14:29:31 [warn]: ML trajectory/predict attempt 1 failed, retrying...
+2026-05-30 14:29:31 [warn]: ML collision/analyse failed after 2 attempt(s): fetch failed
+2026-05-30 14:29:31 [warn]: ML trajectory/predict failed after 2 attempt(s): fetch failed
+2026-05-30 14:30:01 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-30 14:30:01 [warn]: ML trajectory/predict attempt 1 failed, retrying...
+2026-05-30 14:30:01 [warn]: ML trajectory/predict failed after 2 attempt(s): fetch failed
+2026-05-30 14:30:31 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-30 14:30:31 [warn]: ML collision/analyse attempt 1 failed, retrying...
+2026-05-30 14:30:31 [warn]: ML trajectory/predict attempt 1 failed, retrying...
+2026-05-30 14:30:31 [warn]: ML collision/analyse failed after 2 attempt(s): fetch failed
+2026-05-30 14:30:31 [warn]: ML trajectory/predict failed after 2 attempt(s): fetch failed
+2026-05-30 14:30:59 [info]: Socket disconnected: IdvgWoShL95ygUAlAAAD — transport close
+2026-05-30 14:31:01 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-05-30 14:31:01 [warn]: ML trajectory/predict attempt 1 failed, retrying...
+2026-05-30 14:31:01 [warn]: ML trajectory/predict failed after 2 attempt(s): fetch failed
+2026-05-30 14:31:07 [info]: Socket disconnected: Ai5G4ynjwrq_IxoWAAAB — transport close
+2026-07-14 22:00:52 [info]: ✅ MongoDB connected: localhost
+2026-07-14 22:00:52 [info]: ✅ ML Socket.io loops started
+2026-07-14 22:00:52 [info]: ✅ Socket.io initialised
+2026-07-14 22:00:52 [info]: 🚀 Server running on http://localhost:5001 [development]
+2026-07-14 22:01:12 [info]: Socket connected: EfrOM0y9BRr8ot88AAAB
+2026-07-14 22:01:12 [info]: EfrOM0y9BRr8ot88AAAB subscribed to sat:SAT-ALPHA-7
+2026-07-14 22:01:12 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-07-14 22:01:12 [http]: ::1 - - [14/Jul/2026:16:31:12 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:01:12 [info]: EfrOM0y9BRr8ot88AAAB subscribed to sat:SAT-ALPHA-7
+2026-07-14 22:01:12 [http]: ::1 - - [14/Jul/2026:16:31:12 +0000] "GET /api/satellites HTTP/1.1" 200 3068 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:01:12 [http]: ::1 - - [14/Jul/2026:16:31:12 +0000] "GET /api/satellites HTTP/1.1" 200 3068 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:01:12 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-07-14 22:01:12 [http]: ::1 - - [14/Jul/2026:16:31:12 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:01:13 [http]: ::1 - - [14/Jul/2026:16:31:13 +0000] "GET /api/alerts HTTP/1.1" 200 2087 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:01:13 [http]: ::1 - - [14/Jul/2026:16:31:13 +0000] "GET /api/debris HTTP/1.1" 200 3062 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:01:13 [http]: ::1 - - [14/Jul/2026:16:31:13 +0000] "GET /api/alerts HTTP/1.1" 200 2087 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:01:13 [http]: ::1 - - [14/Jul/2026:16:31:13 +0000] "GET /api/debris HTTP/1.1" 200 3062 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:01:22 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-07-14 22:01:22 [warn]: ML trajectory/predict attempt 1 failed, retrying...
+2026-07-14 22:01:23 [warn]: ML trajectory/predict failed after 2 attempt(s): fetch failed
+2026-07-14 22:01:52 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-07-14 22:01:52 [warn]: ML collision/analyse attempt 1 failed, retrying...
+2026-07-14 22:01:52 [warn]: ML trajectory/predict attempt 1 failed, retrying...
+2026-07-14 22:01:53 [warn]: ML collision/analyse failed after 2 attempt(s): fetch failed
+2026-07-14 22:01:53 [warn]: ML trajectory/predict failed after 2 attempt(s): fetch failed
+2026-07-14 22:02:22 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-07-14 22:02:22 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-07-14 22:02:46 [info]: Socket disconnected: EfrOM0y9BRr8ot88AAAB — transport close
+2026-07-14 22:02:46 [info]: Socket connected: hIbFa0SYqaDnK5eTAAAD
+2026-07-14 22:02:46 [info]: hIbFa0SYqaDnK5eTAAAD subscribed to sat:SAT-ALPHA-7
+2026-07-14 22:02:46 [http]: ::1 - - [14/Jul/2026:16:32:46 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:02:46 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-07-14 22:02:46 [http]: ::1 - - [14/Jul/2026:16:32:46 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:02:46 [http]: ::1 - - [14/Jul/2026:16:32:46 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:02:46 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-07-14 22:02:46 [http]: ::1 - - [14/Jul/2026:16:32:46 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:02:46 [http]: ::1 - - [14/Jul/2026:16:32:46 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:02:46 [http]: ::1 - - [14/Jul/2026:16:32:46 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:02:46 [http]: ::1 - - [14/Jul/2026:16:32:46 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:02:46 [http]: ::1 - - [14/Jul/2026:16:32:46 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:02:47 [info]: hIbFa0SYqaDnK5eTAAAD subscribed to sat:SAT-ALPHA-7
+2026-07-14 22:02:52 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-07-14 22:02:52 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-07-14 22:02:52 [info]: ML collision broadcast: 0 conjunctions
+2026-07-14 22:03:22 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-07-14 22:03:22 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-07-14 22:03:52 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-07-14 22:03:52 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-07-14 22:03:52 [info]: ML collision broadcast: 0 conjunctions
+2026-07-14 22:04:11 [info]: Socket disconnected: hIbFa0SYqaDnK5eTAAAD — transport close
+2026-07-14 22:04:11 [info]: Socket connected: xj0BDSwqG8-P0ypeAAAF
+2026-07-14 22:04:11 [info]: xj0BDSwqG8-P0ypeAAAF subscribed to sat:SAT-ALPHA-7
+2026-07-14 22:04:11 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-07-14 22:04:11 [http]: ::1 - - [14/Jul/2026:16:34:11 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:04:11 [http]: ::1 - - [14/Jul/2026:16:34:11 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:04:11 [http]: ::1 - - [14/Jul/2026:16:34:11 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:04:11 [http]: ::1 - - [14/Jul/2026:16:34:11 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:04:11 [http]: ::1 - - [14/Jul/2026:16:34:11 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:04:11 [http]: ::1 - - [14/Jul/2026:16:34:11 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:04:11 [http]: ::1 - - [14/Jul/2026:16:34:11 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:04:11 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-07-14 22:04:11 [http]: ::1 - - [14/Jul/2026:16:34:11 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:04:11 [info]: xj0BDSwqG8-P0ypeAAAF subscribed to sat:SAT-ALPHA-7
+2026-07-14 22:04:22 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-07-14 22:04:22 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-07-14 22:04:49 [info]: Socket connected: v1AtQYS6lclK-avXAAAH
+2026-07-14 22:04:52 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-07-14 22:04:52 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-07-14 22:04:52 [info]: ML collision broadcast: 0 conjunctions
+2026-07-14 22:04:57 [info]: Socket disconnected: xj0BDSwqG8-P0ypeAAAF — transport close
+2026-07-14 22:04:57 [info]: Socket connected: nyY2TNkYQzDl0mGSAAAJ
+2026-07-14 22:04:57 [info]: nyY2TNkYQzDl0mGSAAAJ subscribed to sat:SAT-ALPHA-7
+2026-07-14 22:04:57 [http]: ::1 - - [14/Jul/2026:16:34:57 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:04:57 [http]: ::1 - - [14/Jul/2026:16:34:57 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:04:57 [http]: ::1 - - [14/Jul/2026:16:34:57 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:04:57 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-07-14 22:04:57 [http]: ::1 - - [14/Jul/2026:16:34:57 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:04:57 [http]: ::1 - - [14/Jul/2026:16:34:57 +0000] "GET /api/satellites HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:04:57 [http]: ::1 - - [14/Jul/2026:16:34:57 +0000] "GET /api/debris HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:04:57 [http]: ::1 - - [14/Jul/2026:16:34:57 +0000] "GET /api/alerts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:04:57 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-07-14 22:04:57 [http]: ::1 - - [14/Jul/2026:16:34:57 +0000] "GET /api/collisions HTTP/1.1" 200 922 "http://localhost:5173/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Safari/605.1.15"
+2026-07-14 22:04:57 [info]: nyY2TNkYQzDl0mGSAAAJ subscribed to sat:SAT-ALPHA-7
+2026-07-14 22:05:22 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-07-14 22:05:22 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-07-14 22:05:52 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-07-14 22:05:52 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-07-14 22:05:52 [info]: ML collision broadcast: 0 conjunctions
+2026-07-14 22:06:22 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-07-14 22:06:22 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-07-14 22:06:52 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-07-14 22:06:52 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-07-14 22:06:52 [info]: ML collision broadcast: 0 conjunctions
+2026-07-14 22:07:22 [info]: Conjunction analysis complete: 3 conjunctions found
+2026-07-14 22:07:22 [info]: ML trajectory broadcast: SAT-ALPHA-7 — 31 points
+2026-07-14 22:07:30 [info]: Socket disconnected: v1AtQYS6lclK-avXAAAH — transport close
+2026-07-14 22:07:30 [info]: Socket disconnected: nyY2TNkYQzDl0mGSAAAJ — transport close

@@ -1,0 +1,39 @@
+# ══════════════════════════════════════════════════════
+# dataset.yaml
+# YOLOv8 Dataset Configuration
+#
+# This file tells YOLOv8 where to find images and labels,
+# how many classes exist, and what each class is named.
+# ══════════════════════════════════════════════════════
+
+# ── Paths (relative to this yaml file) ─────────────────
+path: ./data            # root dataset directory
+train: images/train     # training images   (relative to path)
+val:   images/val       # validation images (relative to path)
+
+# ── Number of classes ──────────────────────────────────
+nc: 3
+
+# ── Class names ────────────────────────────────────────
+# These map integer class IDs → human-readable labels.
+# In YOLO label files, class 0 = debris_small, 1 = debris_large, etc.
+names:
+  0: debris_small    # < 10 cm fragments, hardest to detect
+  1: debris_large    # > 10 cm objects, rocket bodies, dead satellites
+  2: satellite       # active or decommissioned satellites
+
+# ══════════════════════════════════════════════════════
+# YOLO LABEL FORMAT (one .txt per image, same filename):
+#
+#   <class_id> <x_center> <y_center> <width> <height>
+#
+# All values are NORMALISED to [0.0, 1.0] relative to
+# the image width and height.
+#
+# Example label file (image is 640×640 px):
+#   0 0.512 0.348 0.045 0.038   ← small debris near centre
+#   1 0.210 0.750 0.120 0.098   ← large debris bottom-left
+#   2 0.880 0.120 0.200 0.180   ← satellite top-right
+#
+# If an image has no objects, the .txt file is empty.
+# ══════════════════════════════════════════════════════
